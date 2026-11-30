@@ -1,11 +1,12 @@
 
+
 {
   "name": "codesecurity-vulnerability-lab",
   "version": "1.0.0",
   "private": true,
   "description": "Laboratorio de pruebas de vulnerabilidades con TMAS",
   "dependencies": {
-    "axios": "1.15.0",
-    "tar": "7.5.7"
+    "axios": "1.20.0",
+    "tar": "7.5.21"
   }
 }
