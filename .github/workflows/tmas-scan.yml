@@ -1,5 +1,4 @@
 
-
 name: TMAS Code Security Scan
 
 on:
@@ -36,4 +35,13 @@ jobs:
           tmasApiKey: ${{ secrets.TMAS_API_KEY }}
           githubToken: ${{ secrets.GITHUB_TOKEN }}
           artifact: "dir:."
+
+      - name: Upload TMAS Scan Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tmas-scan-report
+          path: scan-report.md
+          if-no-files-found: warn
+
 
